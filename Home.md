@@ -2,6 +2,13 @@ Welcome to the mobi_head_gazebo_moveit wiki!
 
 Here we provide instructions to run the Gazebo simulation of Tablet Head Robot.
 
+Pre-requisites:
+1. Install ROS-Indigo by following instructions from here: http://wiki.ros.org/indigo/Installation/Ubuntu
+2. Install MoveIt by following instructions from here: https://moveit.ros.org/install/
+3. Install Dynamixel controllers:
+`sudo apt-get install ros-indigo-dynamixel-motor`
+
+
 First, create a new catkin workspace and clone the github repository:
 
 `mkdir -p ~/catkin_ws_mobi_head/src`
